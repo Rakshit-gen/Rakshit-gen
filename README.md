@@ -22,7 +22,7 @@ I build backend systems, databases, infrastructure tools, and AI applications. P
 
 | Project | Description |
 | --- | --- |
-| [NuclaDB](https://github.com/Rakshit-gen/NuclaDB) | Distributed vector database built from scratch in Go with HNSW, Raft replication, product quantization and crash-safe persistence. 2.2× Qdrant's QPS at 95.5% recall@10 on SIFT-1M. |
+| [NuclaDB](https://github.com/Rakshit-gen/NuclaDB) | Distributed vector database delivering 7.7K QPS, 99.8% recall, and ~45 MB memory usage in 10K-vector benchmarks. |
 | [shortcut](https://github.com/Rakshit-gen/shortcut) | Go road-routing engine using Contraction Hierarchies. 26.8M nodes, 0.98ms median query latency. |
 | [presign](https://github.com/Rakshit-gen/presign) | Rust-based Ethereum signature risk analyzer covering Permit2, EIP-712, Safe delegatecalls and wallet-draining patterns. |
 | [VantageEdge](https://github.com/Rakshit-gen/vantageEdge) | Multi-tenant API gateway with distributed rate limiting, caching and a gRPC control plane. 70K req/s in local passthrough benchmarks. |
