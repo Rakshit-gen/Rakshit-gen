@@ -38,7 +38,7 @@ Selected merged contributions:
 
 | Project | Contributions |
 | --- | --- |
-| DeepSpeed | Checkpoint reliability, optimizer correctness, autotuning and distributed training fixes. [7 merged PRs](https://github.com/deepspeedai/DeepSpeed/pulls?q=is%3Apr+author%3ARakshit-gen+is%3Amerged) |
+| DeepSpeed | Checkpoint reliability, optimizer correctness, autotuning and distributed training fixes. [Merged PRs](https://github.com/deepspeedai/DeepSpeed/pulls?q=is%3Apr+author%3ARakshit-gen+is%3Amerged) |
 | Hugging Face Accelerate | [RNG state restoration across accelerator backends](https://github.com/huggingface/accelerate/pull/4217) |
 | Expo | [CORS validation](https://github.com/expo/expo/pull/49302), [HTTP Content-Length correction](https://github.com/expo/expo/pull/49305) |
 | Future AGI | [Evaluation failure handling](https://github.com/future-agi/future-agi/pull/2415), [Invitation expiry](https://github.com/future-agi/future-agi/pull/2448) |
