@@ -25,7 +25,7 @@ I build backend systems, databases, infrastructure tools, and AI applications. P
 | [NuclaDB](https://github.com/Rakshit-gen/NuclaDB) | Distributed vector database serving 1.6 to 2.3x Qdrant's queries/s at equal recall on SIFT-1M (1M vectors). |
 | [shortcut](https://github.com/Rakshit-gen/shortcut) | Go road-routing engine using Contraction Hierarchies. 26.8M nodes, 0.98ms median query latency. |
 | [presign](https://github.com/Rakshit-gen/presign) | Rust-based Ethereum signature risk analyzer covering Permit2, EIP-712, Safe delegatecalls and wallet-draining patterns. |
-| [VantageEdge](https://github.com/Rakshit-gen/vantageEdge) | Multi-tenant API gateway with distributed rate limiting, caching and a gRPC control plane. |
+| [VantageEdge](https://github.com/Rakshit-gen/vantageEdge) | Multi-tenant API gateway with distributed rate limiting, caching and a gRPC control plane. ~68K req/s through the full pipeline in local benchmarks. |
 | [Inferoute](https://github.com/Rakshit-gen/inferoute) | LLM inference gateway with backend failover, SSE streaming and semantic caching. 0.8ms mean cache-hit latency in local tests. |
 | [Auralis](https://github.com/Rakshit-gen/auralis) | Audio streaming platform with nine Go, Python and Java services, Kafka, transactional outbox and HLS. |
 | [firstlook](https://github.com/Rakshit-gen/firstlook) | Incident investigation agent with tool calling, evidence validation and human-approved remediation in a simulated environment. |
