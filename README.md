@@ -35,6 +35,16 @@ New here? Start with [why an AI assistant made things up 18% of the time](https:
 
 There are more on [my site](https://rakshitsisodiya.xyz/tools).
 
+## Latest releases
+
+<!-- releases starts -->
+- [NuclaDB v1.2.3](https://github.com/Rakshit-gen/NuclaDB/releases/tag/v1.2.3)
+- [queue-recovery v0.1.1](https://github.com/Rakshit-gen/queue-recovery/releases/tag/v0.1.1)
+- [conclave v0.2.0](https://github.com/Rakshit-gen/conclave/releases/tag/v0.2.0)
+- [inferoute v0.4.0](https://github.com/Rakshit-gen/inferoute/releases/tag/v0.4.0)
+- [wardround v1.0.0](https://github.com/Rakshit-gen/wardround/releases/tag/v1.0.0)
+<!-- releases ends -->
+
 ## Problems I've written up
 
 | What was wrong | Before | After |
@@ -70,7 +80,11 @@ I also have [open PRs](https://github.com/pulls?q=is%3Apr+author%3ARakshit-gen+i
 - **Data:** PostgreSQL, Redis, Kafka, OpenSearch
 - **Running it:** Docker, Terraform and OpenTelemetry, on AWS or GCP
 
+## A drive through my last six months
+
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rakshit-gen/Rakshit-gen/output/snake-dark.svg">
-  <img alt="A snake eating my contribution graph" src="https://raw.githubusercontent.com/Rakshit-gen/Rakshit-gen/output/snake.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rakshit-gen/Rakshit-gen/output/route-dark.svg">
+  <img alt="A car driving the fastest route across six months of my GitHub contributions" src="https://raw.githubusercontent.com/Rakshit-gen/Rakshit-gen/output/route-light.svg" width="100%">
 </picture>
+
+Busy days are fast roads and quiet days are slow ones. The blue wave is Dijkstra's algorithm looking for the fastest way to today, the same way [shortcut](https://github.com/Rakshit-gen/shortcut) started out. It redraws itself every day.
