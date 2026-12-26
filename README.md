@@ -1,59 +1,82 @@
+# Rakshit Sisodiya
 
-<h1 align="center">Rakshit Sisodiya</h1>
+I build backends, databases and the infrastructure under AI products. Most recently I was the only backend engineer on a sales-training platform at HSV Digital, and before that I worked on search and analytics at Wayground (formerly Quizizz). I also wrote [NuclaDB](https://github.com/Rakshit-gen/NuclaDB), a vector database in Go, and I fix bugs in projects like DeepSpeed and Expo.
 
-<p align="center">
-  Software Engineer | Backend, Distributed Systems & AI Infrastructure
-</p>
+I'm open to new roles. [Portfolio](https://rakshitsisodiya.xyz) · [LinkedIn](https://www.linkedin.com/in/rakshit-sisodiya/) · [Email](mailto:sisodiarakshit456@gmail.com) · [Book a call](https://calendly.com/sisodiarakshit456/new-meeting)
 
-<p align="center">
-  <a href="https://rakshitsisodiya.xyz/one">Portfolio</a> ·
-  <a href="https://www.linkedin.com/in/rakshit-sisodiya/">LinkedIn</a> ·
-  <a href="mailto:sisodiarakshit456@gmail.com">Email</a>
-</p>
+<table>
+<tr>
+<td valign="top" width="40%">
 
-## About
+### Latest releases
 
-I build backend systems, databases, infrastructure tools, and AI applications. Previously at HSV Digital and Wayground (Quizizz).
+<!-- releases starts -->
+- [NuclaDB v1.2.3](https://github.com/Rakshit-gen/NuclaDB/releases/tag/v1.2.3)
+- [queue-recovery v0.1.1](https://github.com/Rakshit-gen/queue-recovery/releases/tag/v0.1.1)
+- [conclave v0.2.0](https://github.com/Rakshit-gen/conclave/releases/tag/v0.2.0)
+- [inferoute v0.4.0](https://github.com/Rakshit-gen/inferoute/releases/tag/v0.4.0)
+- [wardround v1.0.0](https://github.com/Rakshit-gen/wardround/releases/tag/v1.0.0)
+<!-- releases ends -->
 
-- **HSV Digital:** Document ingestion, retrieval, AI evaluation, and asynchronous processing. Reduced unsupported AI responses from 18% to below 0.3% in internal evaluations.
-- **Wayground:** Worked on analytics infrastructure processing 50M+ events daily and reduced search p95 latency from 1.2s to below 280ms across 10M+ records.
+</td>
+<td valign="top" width="60%">
 
-## Projects
+### Merged in other people's projects
 
-| Project | Description |
-| --- | --- |
-| [NuclaDB](https://github.com/Rakshit-gen/NuclaDB) | Distributed vector database serving 1.6 to 2.3x Qdrant's queries/s at equal recall on SIFT-1M (1M vectors). |
-| [shortcut](https://github.com/Rakshit-gen/shortcut) | Go road-routing engine using Contraction Hierarchies. 26.8M nodes, 0.98ms median query latency. |
-| [presign](https://github.com/Rakshit-gen/presign) | Rust-based Ethereum signature risk analyzer covering Permit2, EIP-712, Safe delegatecalls and wallet-draining patterns. |
-| [VantageEdge](https://github.com/Rakshit-gen/vantageEdge) | Multi-tenant API gateway with distributed rate limiting, caching and a gRPC control plane. ~68K req/s through the full pipeline in local benchmarks. |
-| [Inferoute](https://github.com/Rakshit-gen/inferoute) | LLM inference gateway with backend failover, SSE streaming and semantic caching. 0.8ms mean cache-hit latency in local tests. |
-| [Auralis](https://github.com/Rakshit-gen/auralis) | Audio streaming platform with nine Go, Python and Java services, Kafka, transactional outbox and HLS. |
-| [firstlook](https://github.com/Rakshit-gen/firstlook) | Incident investigation agent with tool calling, evidence validation and human-approved remediation in a simulated environment. |
+<!-- merged starts -->
+- tinygrad: [unskip test\_unrolled\_padded\_cumsum on mock AMD](https://github.com/tinygrad/tinygrad/pull/19899)
+- future-agi: [Allow creating a Knowledge Base directly from an existing dataset](https://github.com/future-agi/future-agi/pull/2295)
+- dorbit-sdk: [Keep polling through temporary errors in lease()](https://github.com/dorbit-ai/dorbit-sdk/pull/2)
+- dorbit-sdk: [Release the lease after any failed acquire in lease()](https://github.com/dorbit-ai/dorbit-sdk/pull/1)
+- DeepSpeed: [Restore the data sampler's own RNG when resuming from a checkpoint](https://github.com/deepspeedai/DeepSpeed/pull/8788)
+<!-- merged ends -->
 
-Benchmark methodology, implementation status and limitations are documented in each repository.
+</td>
+</tr>
+</table>
 
-## Open Source
+## Things I've built
 
-Selected merged contributions:
+**[NuclaDB](https://nucladb.rakshitsisodiya.xyz)** is a vector database with its own HNSW index, write-ahead log, snapshots and Raft cluster mode. I check it against a running Qdrant server:
 
-| Project | Contributions |
-| --- | --- |
-| DeepSpeed | Checkpoint reliability, optimizer correctness, autotuning and distributed training fixes. [Merged PRs](https://github.com/deepspeedai/DeepSpeed/pulls?q=is%3Apr+author%3ARakshit-gen+is%3Amerged) |
-| Hugging Face Accelerate | [RNG state restoration across accelerator backends](https://github.com/huggingface/accelerate/pull/4217) |
-| Expo | [CORS validation](https://github.com/expo/expo/pull/49302), [HTTP Content-Length correction](https://github.com/expo/expo/pull/49305) |
-| Future AGI | [Evaluation failure handling](https://github.com/future-agi/future-agi/pull/2415), [Invitation expiry](https://github.com/future-agi/future-agi/pull/2448) |
-| Cal.diy | [Organization-scoped username validation](https://github.com/calcom/cal.diy/pull/25941) |
+<a href="https://github.com/Rakshit-gen/NuclaDB/blob/main/docs/benchmarks.md"><picture><source media="(prefers-color-scheme: dark)" srcset="nucladb-vs-qdrant-dark.svg"><img src="nucladb-vs-qdrant-light.svg" width="100%" alt="Queries per second on SIFT-1M at equal recall. At 72% recall: NuclaDB 8,230, Qdrant 5,108. At 85%: 7,343 and 4,049. At 95%: 5,689 and 2,493. At 99%: 2,786 and 1,615. At 99.6%: 1,713 and 996."></picture></a>
 
-Additional open contributions across Temporal, Ollama, Supabase, Prometheus and HydraDB.
+**[inferoute](https://github.com/Rakshit-gen/inferoute)** makes several LLM servers look like one OpenAI endpoint. It sends each conversation back to the backend that already has it cached. With one of two backends killed mid-run, none of about 700k requests failed. Go.
 
-[13 selected merged PRs](https://github.com/pulls?q=is%3Apr+author%3ARakshit-gen+is%3Amerged) · [Open PRs](https://github.com/pulls?q=is%3Apr+author%3ARakshit-gen+is%3Aopen)
+**[Conclave](https://github.com/Rakshit-gen/conclave)** runs durable workflows for AI agents with nothing but Postgres. If a worker crashes, another one continues from the last saved step. Python.
 
-## Technologies
+**[shortcut](https://github.com/Rakshit-gen/shortcut)** finds driving routes across South India's 26.8 million road nodes in 0.98ms at the median. Plain Dijkstra takes 2.56s on the same map. Go.
 
-**Languages:** Go, Python, TypeScript, Java, Rust, SQL
+**[VantageEdge](https://github.com/Rakshit-gen/vantageEdge)** is a multi-tenant API gateway that never reads its database while serving a request. About 68K requests a second on one laptop. Go.
 
-**Systems:** PostgreSQL, Redis, Kafka, OpenSearch, gRPC
+**[Auralis](https://github.com/Rakshit-gen/auralis)** is an audio series app split into nine services, mostly to work through what that split breaks. Go, Python and Java.
 
-**Infrastructure:** AWS, GCP, Docker, Kubernetes, Terraform, OpenTelemetry
+Smaller tools: [presign](https://github.com/Rakshit-gen/presign) flags wallet drainers before you sign, [layerlens](https://github.com/Rakshit-gen/layerlens) shows what each container layer hides, [rowdiff](https://github.com/Rakshit-gen/rowdiff) diffs CSVs bigger than RAM, and [depblast](https://github.com/Rakshit-gen/depblast) finds which of your projects ship a bad package. [All of them](https://rakshitsisodiya.xyz/tools).
 
-**AI:** LangGraph, RAG, vector search, tool calling, LLM evaluation
+## Problems I've written up
+
+| What was wrong | Before | After |
+| --- | ---: | ---: |
+| [An AI assistant made things up, with citations](https://rakshitsisodiya.xyz/case-studies/hsv-sense-ai-grounding) | 18% of answers | under 0.3% |
+| [Slow searches across 10 million records](https://rakshitsisodiya.xyz/case-studies/wayground-search-latency) | 1.2s p95 | under 280ms |
+| [NuclaDB called fsync once per vector](https://rakshitsisodiya.xyz/case-studies/nucladb-durable-writes) | 43.9s for 10,000 | 415ms |
+| [DeepSpeed waited forever on a dead checkpoint process](https://rakshitsisodiya.xyz/case-studies/deepspeed-checkpoint-hang) | hung, no error | times out instead |
+
+## Upstream fixes
+
+- **DeepSpeed**: [checkpoint hangs](https://github.com/deepspeedai/DeepSpeed/pull/7742), [NaNs spreading from one empty parameter](https://github.com/deepspeedai/DeepSpeed/pull/7736), [an autotuner crash](https://github.com/deepspeedai/DeepSpeed/pull/8421), [sampler state lost on resume](https://github.com/deepspeedai/DeepSpeed/pull/8788) and [more](https://github.com/deepspeedai/DeepSpeed/pulls?q=is%3Apr+author%3ARakshit-gen+is%3Amerged)
+- **Hugging Face Accelerate**: [resuming restored only one of the saved RNG states](https://github.com/huggingface/accelerate/pull/4217)
+- **Expo**: [an unescaped dot in a CORS regex](https://github.com/expo/expo/pull/49302) and [a wrong Content-Length for non-ASCII bodies](https://github.com/expo/expo/pull/49305)
+- **Future AGI**: [resent invites that stayed expired](https://github.com/future-agi/future-agi/pull/2448) and [failed evals that never showed as failed](https://github.com/future-agi/future-agi/pull/2415)
+- **Cal.com**: [organization signup blocked by usernames taken elsewhere](https://github.com/calcom/cal.diy/pull/25941)
+
+[Still open](https://github.com/pulls?q=is%3Apr+author%3ARakshit-gen+is%3Aopen): Temporal, Ollama, Supabase, Prometheus and CockroachDB.
+
+## What I use
+
+Go and Python for most backends, Rust when memory matters, TypeScript with NestJS or Next.js for products. PostgreSQL, Redis, Kafka and OpenSearch for data. Docker, Terraform and OpenTelemetry on AWS or GCP.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rakshit-gen/Rakshit-gen/output/snake-dark.svg">
+  <img alt="A snake eating my contribution graph" src="https://raw.githubusercontent.com/Rakshit-gen/Rakshit-gen/output/snake.svg" width="100%">
+</picture>

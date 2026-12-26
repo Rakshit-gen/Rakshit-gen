@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 372" width="860" height="372" role="img" aria-label="NuclaDB and Qdrant queries per second at equal recall on SIFT-1M">
+<style>
+text{font:13px -apple-system,"Segoe UI",Helvetica,Arial,sans-serif;fill:#1f2328}
+.t{font-weight:600;font-size:15px}.d{fill:#59636e}.e{text-anchor:end}
+.bg{fill:#fff}.ax{stroke:#d1d9e0}.a{fill:#257de0}.b{fill:#f47230}
+text{fill:#e6edf3}.d{fill:#9198a1}.bg{fill:#0d1117}.ax{stroke:#3d444d}.a{fill:#338ced}.b{fill:#e76624}
+</style>
+<rect width="860" height="372" class="bg"/>
+<text x="0" y="20" class="t">Queries per second at equal recall, SIFT-1M</text>
+<rect x="640" y="10" width="12" height="12" rx="2" class="a"/><text x="658" y="21">NuclaDB</text>
+<rect x="740" y="10" width="12" height="12" rx="2" class="b"/><text x="758" y="21">Qdrant 1.19</text>
+<text x="0" y="52" class="d">recall@10</text>
+<text x="104" y="90" class="e">72%</text>
+<path d="M120 66h646.0q4 0 4 4v10q0 4 -4 4h-646.0z" class="a"/><text x="778.0" y="80">8,230</text>
+<path d="M120 86h399.4q4 0 4 4v10q0 4 -4 4h-399.4z" class="b"/><text x="531.4" y="100">5,108</text>
+<text x="104" y="144" class="e">85%</text>
+<path d="M120 120h575.9q4 0 4 4v10q0 4 -4 4h-575.9z" class="a"/><text x="707.9" y="134">7,343</text>
+<path d="M120 140h315.8q4 0 4 4v10q0 4 -4 4h-315.8z" class="b"/><text x="447.8" y="154">4,049</text>
+<text x="104" y="198" class="e">95%</text>
+<path d="M120 174h445.3q4 0 4 4v10q0 4 -4 4h-445.3z" class="a"/><text x="577.3" y="188">5,689</text>
+<path d="M120 194h192.9q4 0 4 4v10q0 4 -4 4h-192.9z" class="b"/><text x="324.9" y="208">2,493</text>
+<text x="104" y="252" class="e">99%</text>
+<path d="M120 228h216.0q4 0 4 4v10q0 4 -4 4h-216.0z" class="a"/><text x="348.0" y="242">2,786</text>
+<path d="M120 248h123.6q4 0 4 4v10q0 4 -4 4h-123.6z" class="b"/><text x="255.6" y="262">1,615</text>
+<text x="104" y="306" class="e">99.6%</text>
+<path d="M120 282h131.3q4 0 4 4v10q0 4 -4 4h-131.3z" class="a"/><text x="263.3" y="296">1,713</text>
+<path d="M120 302h74.7q4 0 4 4v10q0 4 -4 4h-74.7z" class="b"/><text x="206.7" y="316">996</text>
+<path d="M120 60V328" class="ax" fill="none"/>
+<text x="0" y="358" class="d">1M vectors, one client, median of 5 runs on an Apple M4 laptop. The gap was smaller on a cloud VM: 2,064 against 1,871 (Qdrant 1.20) at 95.5%.</text>
+</svg>
