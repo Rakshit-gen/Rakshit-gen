@@ -12,9 +12,9 @@ I'm a backend engineer working on databases, distributed systems and AI infrastr
 
 **[NuclaDB](https://github.com/Rakshit-gen/NuclaDB)** · Go · [live site](https://nucladb.rakshitsisodiya.xyz)<br>A vector database written from scratch: an HNSW index for search, a write-ahead log so acknowledged writes survive a crash, and Raft consensus for running as a cluster.
 
-<a href="https://github.com/Rakshit-gen/NuclaDB/blob/main/docs/benchmarks.md"><picture><source media="(prefers-color-scheme: dark)" srcset="nucladb-vs-qdrant-dark.svg"><img src="nucladb-vs-qdrant-light.svg" width="100%" alt="Queries per second on SIFT-1M at equal recall. At 72% recall: NuclaDB 8,230, Qdrant 5,108. At 85%: 7,343 and 4,049. At 95%: 5,689 and 2,493. At 99%: 2,786 and 1,615. At 99.6%: 1,713 and 996."></picture></a>
+<a href="https://github.com/Rakshit-gen/NuclaDB/blob/main/docs/benchmarks.md"><picture><source media="(prefers-color-scheme: dark)" srcset="nucladb-vs-qdrant-dark.svg"><img src="nucladb-vs-qdrant-light.svg" width="100%" alt="Queries per second on SIFT-1M at equal recall, Apple M4, November 28, 2026. At 72% recall: NuclaDB 8,230, Qdrant 5,108. At 85%: 7,343 and 4,049. At 95%: 5,689 and 2,493. At 99%: 2,786 and 1,615. At 99.6%: 1,713 and 996."></picture></a>
 
-One run went the other way. On December 11, [Qdrant 1.20.3 led 2,591 to 1,442](https://github.com/Rakshit-gen/NuclaDB/blob/main/docs/benchmark-sift1m-v1.1.0.md) at 95% recall. A snapshot had landed mid-test, though that doesn't explain the whole gap. [Rerunning the same binaries](https://github.com/Rakshit-gen/NuclaDB/pull/36) gave NuclaDB 5,666 and Qdrant 2,420.
+**Benchmark reproducibility:** a December 11 run had [Qdrant 1.20.3 ahead, 2,591 to 1,442](https://github.com/Rakshit-gen/NuclaDB/blob/main/docs/benchmark-sift1m-v1.1.0.md) at 95% recall. It didn't reproduce: [the same binaries, rerun](https://github.com/Rakshit-gen/NuclaDB/pull/36), gave NuclaDB 5,666 and Qdrant 2,420.
 
 **[inferoute](https://github.com/Rakshit-gen/inferoute)** · Go · [live site](https://inferoute-lime.vercel.app)<br>An inference gateway that puts several LLM servers behind one OpenAI-compatible API, with prefix-aware routing, failover and semantic caching. I killed a backend mid-test and none of about 700k requests failed.
 
