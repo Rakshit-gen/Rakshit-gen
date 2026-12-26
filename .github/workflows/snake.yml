@@ -19,7 +19,9 @@ jobs:
         uses: Platane/snk/svg-only@v3
         with:
           github_user_name: Rakshit-gen   # ⚡ change if your username is different
-          outputs: dist/snake.svg
+          outputs: |
+            dist/snake.svg
+            dist/snake-dark.svg?palette=github-dark
 
       - name: Push Snake to output branch
         uses: peaceiris/actions-gh-pages@v3
