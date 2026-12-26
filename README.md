@@ -37,21 +37,27 @@ I'm open to new roles. [Portfolio](https://rakshitsisodiya.xyz) · [LinkedIn](ht
 
 ## Things I've built
 
-**[NuclaDB](https://nucladb.rakshitsisodiya.xyz)** is a vector database with its own HNSW index, write-ahead log, snapshots and Raft cluster mode. I check it against a running Qdrant server:
+**[NuclaDB](https://github.com/Rakshit-gen/NuclaDB)** · [site](https://nucladb.rakshitsisodiya.xyz)<br>
+A vector database with its own HNSW index, write-ahead log, snapshots and Raft cluster mode. I check it against a running Qdrant server:
 
 <a href="https://github.com/Rakshit-gen/NuclaDB/blob/main/docs/benchmarks.md"><picture><source media="(prefers-color-scheme: dark)" srcset="nucladb-vs-qdrant-dark.svg"><img src="nucladb-vs-qdrant-light.svg" width="100%" alt="Queries per second on SIFT-1M at equal recall. At 72% recall: NuclaDB 8,230, Qdrant 5,108. At 85%: 7,343 and 4,049. At 95%: 5,689 and 2,493. At 99%: 2,786 and 1,615. At 99.6%: 1,713 and 996."></picture></a>
 
-**[inferoute](https://github.com/Rakshit-gen/inferoute)** makes several LLM servers look like one OpenAI endpoint. It sends each conversation back to the backend that already has it cached. With one of two backends killed mid-run, none of about 700k requests failed. Go.
+**[inferoute](https://github.com/Rakshit-gen/inferoute)** · [site](https://inferoute-lime.vercel.app)<br>
+Makes several LLM servers look like one OpenAI endpoint. It sends each conversation back to the backend that already has it cached. With one of two backends killed mid-run, none of about 700k requests failed. Go.
 
-**[Conclave](https://github.com/Rakshit-gen/conclave)** runs durable workflows for AI agents with nothing but Postgres. If a worker crashes, another one continues from the last saved step. Python.
+**[Conclave](https://github.com/Rakshit-gen/conclave)** · [site](https://conclave-bice-tau.vercel.app)<br>
+Runs durable workflows for AI agents with nothing but Postgres. If a worker crashes, another one continues from the last saved step. Python.
 
-**[shortcut](https://github.com/Rakshit-gen/shortcut)** finds driving routes across South India's 26.8 million road nodes in 0.98ms at the median. Plain Dijkstra takes 2.56s on the same map. Go.
+**[shortcut](https://github.com/Rakshit-gen/shortcut)**<br>
+Finds driving routes across South India's 26.8 million road nodes in 0.98ms at the median. Plain Dijkstra takes 2.56s on the same map. Go.
 
-**[VantageEdge](https://github.com/Rakshit-gen/vantageEdge)** is a multi-tenant API gateway that never reads its database while serving a request. About 68K requests a second on one laptop. Go.
+**[VantageEdge](https://github.com/Rakshit-gen/vantageEdge)** · [site](https://vantageedge.vercel.app)<br>
+A multi-tenant API gateway that never reads its database while serving a request. About 68K requests a second on one laptop. Go.
 
-**[Auralis](https://github.com/Rakshit-gen/auralis)** is an audio series app split into nine services, mostly to work through what that split breaks. Go, Python and Java.
+**[Auralis](https://github.com/Rakshit-gen/auralis)** · [site](https://auralis-web-topaz.vercel.app)<br>
+An audio series app split into nine services, mostly to work through what that split breaks. Go, Python and Java.
 
-Smaller tools: [presign](https://github.com/Rakshit-gen/presign) flags wallet drainers before you sign, [layerlens](https://github.com/Rakshit-gen/layerlens) shows what each container layer hides, [rowdiff](https://github.com/Rakshit-gen/rowdiff) diffs CSVs bigger than RAM, and [depblast](https://github.com/Rakshit-gen/depblast) finds which of your projects ship a bad package. [All of them](https://rakshitsisodiya.xyz/tools).
+Smaller tools: [queue-recovery](https://github.com/Rakshit-gen/queue-recovery) ([site](https://rakshit-gen.github.io/queue-recovery/)) kills queue workers and checks no job is lost, [presign](https://github.com/Rakshit-gen/presign) flags wallet drainers before you sign, [layerlens](https://github.com/Rakshit-gen/layerlens) shows what each container layer hides, [rowdiff](https://github.com/Rakshit-gen/rowdiff) diffs CSVs bigger than RAM, and [depblast](https://github.com/Rakshit-gen/depblast) finds which of your projects ship a bad package. [All of them](https://rakshitsisodiya.xyz/tools).
 
 ## Problems I've written up
 
