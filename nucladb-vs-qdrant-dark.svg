@@ -26,5 +26,5 @@ text{fill:#e6edf3}.d{fill:#9198a1}.bg{fill:#0d1117}.ax{stroke:#3d444d}.a{fill:#3
 <path d="M120 282h131.3q4 0 4 4v10q0 4 -4 4h-131.3z" class="a"/><text x="263.3" y="296">1,713</text>
 <path d="M120 302h74.7q4 0 4 4v10q0 4 -4 4h-74.7z" class="b"/><text x="206.7" y="316">996</text>
 <path d="M120 60V328" class="ax" fill="none"/>
-<text x="0" y="358" class="d">1M vectors, one client, median of 5 runs on an Apple M4 laptop. The gap was smaller on a cloud VM: 2,064 against 1,871 (Qdrant 1.20) at 95.5%.</text>
+<text x="0" y="358" class="d">1M vectors, one client, median of 5 runs, Apple M4, November 28, 2026. On a cloud VM: 2,064 against 1,871 (Qdrant 1.20) at 95.5%.</text>
 </svg>

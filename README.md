@@ -1,41 +1,34 @@
 # Hi, I'm Rakshit
 
-I'm a backend engineer. I build databases, gateways and the systems that AI products run on, and I'm open to new roles.
+I'm a backend engineer working on databases, distributed systems and AI infrastructure. I'm open to new roles.
 
-- **Before:** the only backend engineer on a sales-training platform at HSV Digital, and search and analytics at Wayground (formerly Quizizz)
-- **On the side:** [NuclaDB](https://github.com/Rakshit-gen/NuclaDB), a vector database I wrote in Go
+- **HSV Digital:** as the only backend engineer on a sales-training platform, I cut unsupported AI answers [from 18% to under 0.3%](https://rakshitsisodiya.xyz/case-studies/hsv-sense-ai-grounding)
+- **Wayground (formerly Quizizz):** I built the pipeline that moves [50M+ events a day](https://rakshitsisodiya.xyz/case-studies/wayground-analytics-pipeline) into BigQuery in under 30 seconds
 - **Open source:** merged fixes in DeepSpeed, Hugging Face Accelerate, Expo and Cal.com
 
 [Portfolio](https://rakshitsisodiya.xyz) · [LinkedIn](https://www.linkedin.com/in/rakshit-sisodiya/) · [Email](mailto:sisodiarakshit456@gmail.com) · [Book a call](https://calendly.com/sisodiarakshit456/new-meeting)
 
-New here? Start with [why an AI assistant made things up 18% of the time](https://rakshitsisodiya.xyz/case-studies/hsv-sense-ai-grounding), and how I got that under 0.3%.
-
 ## Main projects
 
-**[NuclaDB](https://github.com/Rakshit-gen/NuclaDB)** · Go · [live site](https://nucladb.rakshitsisodiya.xyz)<br>A database that finds similar text or images by their embeddings. I wrote the search index, the crash-safe storage and the clustering, and I test it against Qdrant:
+**[NuclaDB](https://github.com/Rakshit-gen/NuclaDB)** · Go · [live site](https://nucladb.rakshitsisodiya.xyz)<br>A vector database written from scratch: an HNSW index for search, a write-ahead log so acknowledged writes survive a crash, and Raft consensus for running as a cluster.
 
 <a href="https://github.com/Rakshit-gen/NuclaDB/blob/main/docs/benchmarks.md"><picture><source media="(prefers-color-scheme: dark)" srcset="nucladb-vs-qdrant-dark.svg"><img src="nucladb-vs-qdrant-light.svg" width="100%" alt="Queries per second on SIFT-1M at equal recall. At 72% recall: NuclaDB 8,230, Qdrant 5,108. At 85%: 7,343 and 4,049. At 95%: 5,689 and 2,493. At 99%: 2,786 and 1,615. At 99.6%: 1,713 and 996."></picture></a>
 
-**[inferoute](https://github.com/Rakshit-gen/inferoute)** · Go · [live site](https://inferoute-lime.vercel.app)<br>Puts several LLM servers behind one OpenAI-style address. When a server dies, requests move to another: I killed one mid-test and none of about 700k requests failed.
+One run went the other way. On December 11, [Qdrant 1.20.3 led 2,591 to 1,442](https://github.com/Rakshit-gen/NuclaDB/blob/main/docs/benchmark-sift1m-v1.1.0.md) at 95% recall. A snapshot had landed mid-test, though that doesn't explain the whole gap. [Rerunning the same binaries](https://github.com/Rakshit-gen/NuclaDB/pull/36) gave NuclaDB 5,666 and Qdrant 2,420.
 
-**[Conclave](https://github.com/Rakshit-gen/conclave)** · Python · [live site](https://conclave-bice-tau.vercel.app)<br>Lets AI agent workflows survive crashes. Every step is saved in Postgres, so another worker picks up where the last one stopped.
+**[inferoute](https://github.com/Rakshit-gen/inferoute)** · Go · [live site](https://inferoute-lime.vercel.app)<br>An inference gateway that puts several LLM servers behind one OpenAI-compatible API, with prefix-aware routing, failover and semantic caching. I killed a backend mid-test and none of about 700k requests failed.
 
-**[shortcut](https://github.com/Rakshit-gen/shortcut)** · Go<br>Finds driving routes across South India, a map of 26.8 million points, in about a millisecond. The textbook algorithm takes 2.56 seconds.
+**[Conclave](https://github.com/Rakshit-gen/conclave)** · Python · [live site](https://conclave-bice-tau.vercel.app)<br>Durable execution for AI agents. Every step is saved in Postgres, so when a worker crashes another one picks up where it stopped.
 
-**[VantageEdge](https://github.com/Rakshit-gen/vantageEdge)** · Go · [live site](https://vantageedge.vercel.app)<br>One front door for many customers' APIs, with login, rate limits and caching. Handles about 68K requests a second on one laptop.
+**Also built**
 
-**[Auralis](https://github.com/Rakshit-gen/auralis)** · Go, Python, Java · [live site](https://auralis-web-topaz.vercel.app)<br>An audio series app split into nine services. I built it to learn how to keep separate services in sync when one of them fails.
+- [shortcut](https://github.com/Rakshit-gen/shortcut): routes across 26.8M road nodes in about a millisecond, using Contraction Hierarchies
+- [VantageEdge](https://github.com/Rakshit-gen/vantageEdge) ([live site](https://vantageedge.vercel.app)): a multi-tenant API gateway, about 68K requests a second on one laptop
+- [Auralis](https://github.com/Rakshit-gen/auralis) ([live site](https://auralis-web-topaz.vercel.app)): an audio app in nine services, kept in sync with Kafka and a transactional outbox
+- [Smaller tools](https://rakshitsisodiya.xyz/tools) for security, containers, data and CI
 
-**Smaller tools**
-
-- [presign](https://github.com/Rakshit-gen/presign) warns you before you sign a crypto transaction that would drain your wallet
-- [layerlens](https://github.com/Rakshit-gen/layerlens) shows what is taking up space in a container image
-- [rowdiff](https://github.com/Rakshit-gen/rowdiff) compares two CSV files, even ones bigger than your RAM
-- [depblast](https://github.com/Rakshit-gen/depblast) finds which of your projects use a bad package version
-
-There are more on [my site](https://rakshitsisodiya.xyz/tools).
-
-## Latest releases
+<details>
+<summary>Latest releases</summary>
 
 <!-- releases starts -->
 - [NuclaDB v1.2.3](https://github.com/Rakshit-gen/NuclaDB/releases/tag/v1.2.3)
@@ -45,16 +38,15 @@ There are more on [my site](https://rakshitsisodiya.xyz/tools).
 - [wardround v1.0.0](https://github.com/Rakshit-gen/wardround/releases/tag/v1.0.0)
 <!-- releases ends -->
 
+</details>
+
 ## Problems I've written up
 
 | What was wrong | Before | After |
 | --- | ---: | ---: |
-| [An AI assistant made things up, with citations](https://rakshitsisodiya.xyz/case-studies/hsv-sense-ai-grounding) | 18% of answers | under 0.3% |
-| [Slow searches across 10 million records](https://rakshitsisodiya.xyz/case-studies/wayground-search-latency) | 1.2s | under 280ms |
+| [Slow searches across 10 million records](https://rakshitsisodiya.xyz/case-studies/wayground-search-latency) | 1.2s p95 | under 280ms |
 | [Saving 10,000 vectors to NuclaDB took too long](https://rakshitsisodiya.xyz/case-studies/nucladb-durable-writes) | 43.9s | 415ms |
 | [A DeepSpeed training job could hang forever](https://rakshitsisodiya.xyz/case-studies/deepspeed-checkpoint-hang) | no error | times out |
-
-Search times are p95: 95% of searches were faster than this.
 
 ## Open source
 
@@ -64,7 +56,8 @@ Search times are p95: 95% of searches were faster than this.
 - **Future AGI**: [resent invites that stayed expired](https://github.com/future-agi/future-agi/pull/2448) and [failed evals that never showed as failed](https://github.com/future-agi/future-agi/pull/2415)
 - **Cal.com**: [organization signup blocked by usernames taken elsewhere](https://github.com/calcom/cal.diy/pull/25941)
 
-**Latest merged**
+<details>
+<summary>Latest merged PRs</summary>
 
 <!-- merged starts -->
 - tinygrad: [unskip test\_unrolled\_padded\_cumsum on mock AMD](https://github.com/tinygrad/tinygrad/pull/19899)
@@ -72,13 +65,7 @@ Search times are p95: 95% of searches were faster than this.
 - dorbit-sdk: [Keep polling through temporary errors in lease()](https://github.com/dorbit-ai/dorbit-sdk/pull/2)
 <!-- merged ends -->
 
-I also have [open PRs](https://github.com/pulls?q=is%3Apr+author%3ARakshit-gen+is%3Aopen) in Temporal, Ollama, Supabase, Prometheus and CockroachDB.
-
-## What I use
-
-- **Languages:** Go, Python, TypeScript, Rust
-- **Data:** PostgreSQL, Redis, Kafka, OpenSearch
-- **Running it:** Docker, Terraform and OpenTelemetry, on AWS or GCP
+</details>
 
 ## A drive through my last six months
 
