@@ -1,19 +1,13 @@
-"""Fill the releases and merged PR lists in README.md from the GitHub API."""
+"""Fill the merged PR list in README.md from the GitHub API."""
 import json
 import os
 import re
 import urllib.request
 
 USER = "Rakshit-gen"
-COUNT = 5
+MERGED = 3
 QUERY = """
-query($user: String!, $merged: String!) {
-  user(login: $user) {
-    repositories(first: 100, privacy: PUBLIC, ownerAffiliations: OWNER, isFork: false,
-                 orderBy: {field: PUSHED_AT, direction: DESC}) {
-      nodes { name latestRelease { tagName publishedAt url } }
-    }
-  }
+query($merged: String!) {
   search(type: ISSUE, first: 50, query: $merged) {
     nodes { ... on PullRequest { title url mergedAt repository { name } } }
   }
@@ -23,7 +17,7 @@ query($user: String!, $merged: String!) {
 
 def fetch():
     merged = f"is:pr is:merged is:public author:{USER} -user:{USER} sort:updated-desc"
-    body = json.dumps({"query": QUERY, "variables": {"user": USER, "merged": merged}})
+    body = json.dumps({"query": QUERY, "variables": {"merged": merged}})
     request = urllib.request.Request(
         "https://api.github.com/graphql",
         data=body.encode(),
@@ -53,18 +47,12 @@ def fill(readme, name, lines):
 
 def main():
     data = fetch()
-    repos = [r for r in data["user"]["repositories"]["nodes"] if r["latestRelease"]]
-    repos.sort(key=lambda r: r["latestRelease"]["publishedAt"], reverse=True)
     prs = sorted(data["search"]["nodes"], key=lambda p: p["mergedAt"], reverse=True)
 
     with open("README.md", encoding="utf-8") as f:
         readme = f.read()
-    readme = fill(readme, "releases", [
-        f"- [{r['name']} {r['latestRelease']['tagName']}]({r['latestRelease']['url']})"
-        for r in repos[:COUNT]
-    ])
     readme = fill(readme, "merged", [
-        f"- {p['repository']['name']}: [{escape(p['title'])}]({p['url']})" for p in prs[:COUNT]
+        f"- {p['repository']['name']}: [{escape(p['title'])}]({p['url']})" for p in prs[:MERGED]
     ])
     with open("README.md", "w", encoding="utf-8") as f:
         f.write(readme)

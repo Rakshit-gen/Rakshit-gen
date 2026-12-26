@@ -17,10 +17,10 @@ jobs:
       - run: python3 update_readme.py
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-      - name: Commit if the lists changed
+      - name: Commit if the list changed
         run: |
           git diff --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -am "Update releases and merged PRs"
+          git commit -am "Update merged PRs"
           git push
