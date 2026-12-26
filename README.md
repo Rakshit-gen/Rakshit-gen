@@ -6,7 +6,7 @@ I'm a backend engineer working on databases, distributed systems and AI infrastr
 - **Wayground (formerly Quizizz):** I built the pipeline that moves [50M+ events a day](https://rakshitsisodiya.xyz/case-studies/wayground-analytics-pipeline) into BigQuery in under 30 seconds
 - **Open source:** merged fixes in DeepSpeed, Hugging Face Accelerate, Expo and Cal.com
 
-[Portfolio](https://rakshitsisodiya.xyz) · [LinkedIn](https://www.linkedin.com/in/rakshit-sisodiya/) · [Email](mailto:sisodiarakshit456@gmail.com) · [Book a call](https://calendly.com/sisodiarakshit456/new-meeting)
+[Portfolio](https://rakshitsisodiya.xyz) · [Resume](https://drive.google.com/file/d/10-jHUm3HI6lGHQjJOvyMbfh9ZkSrXhSk/view) · [LinkedIn](https://www.linkedin.com/in/rakshit-sisodiya/) · [Email](mailto:sisodiarakshit456@gmail.com) · [Book a call](https://calendly.com/sisodiarakshit456/new-meeting)
 
 ## Main projects
 
