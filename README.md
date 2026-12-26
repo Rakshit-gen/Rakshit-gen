@@ -57,7 +57,7 @@ A multi-tenant API gateway that never reads its database while serving a request
 **[Auralis](https://github.com/Rakshit-gen/auralis)** · [site](https://auralis-web-topaz.vercel.app)<br>
 An audio series app split into nine services, mostly to work through what that split breaks. Go, Python and Java.
 
-Smaller tools: [queue-recovery](https://github.com/Rakshit-gen/queue-recovery) ([site](https://rakshit-gen.github.io/queue-recovery/)) kills queue workers and checks no job is lost, [presign](https://github.com/Rakshit-gen/presign) flags wallet drainers before you sign, [layerlens](https://github.com/Rakshit-gen/layerlens) shows what each container layer hides, [rowdiff](https://github.com/Rakshit-gen/rowdiff) diffs CSVs bigger than RAM, and [depblast](https://github.com/Rakshit-gen/depblast) finds which of your projects ship a bad package. [All of them](https://rakshitsisodiya.xyz/tools).
+Smaller tools: [presign](https://github.com/Rakshit-gen/presign) flags wallet drainers before you sign, [layerlens](https://github.com/Rakshit-gen/layerlens) shows what each container layer hides, [rowdiff](https://github.com/Rakshit-gen/rowdiff) diffs CSVs bigger than RAM, and [depblast](https://github.com/Rakshit-gen/depblast) finds which of your projects ship a bad package. [All of them](https://rakshitsisodiya.xyz/tools).
 
 ## Problems I've written up
 
